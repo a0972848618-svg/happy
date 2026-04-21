@@ -1,0 +1,113 @@
+body {
+    margin: 0;
+    font-family: "Noto Sans TC", sans-serif;
+    background: #f5f5f5;
+}
+
+/* 主內容 */
+.content {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* 主標語 */
+.hero {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.hero h1 {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+/* 區塊 */
+.section {
+    margin: 50px 0;
+}
+
+.section h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* ✅ 圖片格子（核心） */
+.img-box {
+    width: 100%;
+    aspect-ratio: 4 / 3; /* 固定比例 */
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* 裁切填滿 */
+    display: block;
+}
+
+/* 行程滑動 */
+.tour-slider {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+}
+
+.tour-card {
+    min-width: 260px;
+    background: white;
+    border-radius: 12px;
+    padding: 12px;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.tour-card h3 {
+    margin: 10px 0 5px;
+}
+
+.tour-card p {
+    color: #ff4d4f;
+    font-weight: bold;
+}
+
+.tour-card span {
+    font-size: 14px;
+    color: #666;
+}
+
+/* 優勢 */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.feature {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* 分類 */
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.category-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.category-card p {
+    padding: 12px;
+    font-weight: bold;
+}
